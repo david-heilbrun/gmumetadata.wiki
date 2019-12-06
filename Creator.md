@@ -47,11 +47,9 @@
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>Scott, Arthur E., 1917-1976
-</br>
-Federal Theatre Project (U.S.). National Service Bureau
-</br>
-Unknown
+   <td><p>Scott, Arthur E., 1917-1976</p>
+<p>Federal Theatre Project (U.S.). National Service Bureau</p>
+<p>Unknown<p>
    </td>
   </tr>
 </table>
