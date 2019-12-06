@@ -1,10 +1,6 @@
-# Metadata Application Profile 
+# Metadata Application Profile for Digital Collections
 
 
-# for Digital Collections
-
-
-[TOC]
 
 
 This document outlines standard usage of Dublin Core elements recommended for use in all digital collections of the Special Collections Research Center at George Mason University. Some collections may require more precise standards, but this document aims to integrate standards for digital collections metadata to a common denominator. 
@@ -12,62 +8,8 @@ This document outlines standard usage of Dublin Core elements recommended for us
 At the moment these standards only apply to text and still image materials. Standards for moving images and sound recordings will be established at a later date.
 
 
-<table>
-  <tr>
-   <td><strong>Element name</strong>
-   </td>
-   <td>Name of the element.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Required</strong>
-   </td>
-   <td>Is the element required for all items?
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Dublin Core mapping</strong>
-   </td>
-   <td>Mapping to dcterms schema.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Label in MARS</strong>
-   </td>
-   <td>Label(s) for element in MARS DSpace repository.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Label in LUNA</strong>
-   </td>
-   <td>Label(s) for element in LUNA images repository.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Description</strong>
-   </td>
-   <td>Description of element.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Input standards</strong>
-   </td>
-   <td>Is a controlled vocabulary or encoding standard required?
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Usage examples</strong>
-   </td>
-   <td>Examples of element usage.
-   </td>
-  </tr>
-  <tr>
-   <td><strong>Notes</strong>
-   </td>
-   <td>Any additional notes about usage in our digital platforms.
-   </td>
-  </tr>
-</table>
+
+# Core elements
 
 
 
