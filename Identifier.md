@@ -59,7 +59,9 @@ http://hdl.handle.net/1920/11625
   <tr>
    <td><strong>Notes</strong>
    </td>
-   <td>In MARS, unique URIs are assigned to each item upon ingest.
+   <td>
+<p>
+In MARS, unique URIs are assigned to each item upon ingest.
 <p>
 In LUNA, this is the filename created according to SCRC guidelines.
    </td>
