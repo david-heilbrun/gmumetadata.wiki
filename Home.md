@@ -7,3 +7,21 @@ This document outlines standard usage of Dublin Core elements recommended for us
 
 At the moment these standards only apply to text and still image materials. Standards for moving images and sound recordings will be established at a later date.
 
+
+## Core elements
+
+[Identifier](https://github.com/david-heilbrun/gmumetadata/wiki/Identifier)
+[Title](https://github.com/david-heilbrun/gmumetadata/wiki/Title)
+[Date](https://github.com/david-heilbrun/gmumetadata/wiki/Date)
+[Type](https://github.com/david-heilbrun/gmumetadata/wiki/Type)
+[Rights Statement](https://github.com/david-heilbrun/gmumetadata/wiki/Rights)
+[Creator](https://github.com/david-heilbrun/gmumetadata/wiki/Creator)
+[Description](https://github.com/david-heilbrun/gmumetadata/wiki/Description)
+[Subject (Controlled)](https://github.com/david-heilbrun/gmumetadata/wiki/Subject-(Controlled))
+[Subject (Uncontrolled)](https://github.com/david-heilbrun/gmumetadata/wiki/Subject-(Uncontrolled))
+[Temporal Coverage ](https://github.com/david-heilbrun/gmumetadata/wiki/Temporal)
+[Spatial Coverage](https://github.com/david-heilbrun/gmumetadata/wiki/Spatial)
+[Genre/Form](https://github.com/david-heilbrun/gmumetadata/wiki/Genre)
+[Extent](https://github.com/david-heilbrun/gmumetadata/wiki/Extent)
+[Is Part Of](https://github.com/david-heilbrun/gmumetadata/wiki/Is-Part-Of)
+[Source Location](https://github.com/david-heilbrun/gmumetadata/wiki/Source)
