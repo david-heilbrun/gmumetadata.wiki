@@ -47,7 +47,9 @@
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>Fairfax County (Va.)
+   <td>
+<p>
+Fairfax County (Va.)
 <p>
 Reston (Va.)
    </td>
