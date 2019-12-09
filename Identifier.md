@@ -23,7 +23,9 @@
   <tr>
    <td><strong>Label in MARS</strong>
    </td>
-   <td>dc.identifier
+   <td>
+<p>
+dc.identifier
 <p>
 Refined as dc.identifier.uri
    </td>
