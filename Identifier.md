@@ -49,7 +49,9 @@ Refined as dc.identifier.uri
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>C0001B01F001_01.jpg
+   <td>
+<p>
+C0001B01F001_01.jpg
 <p>
 http://hdl.handle.net/1920/11625
    </td>
