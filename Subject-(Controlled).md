@@ -49,7 +49,9 @@ dc.subject.other
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>Children
+   <td>
+<p>
+Children
 <p>
 Armored trains
 <p>
