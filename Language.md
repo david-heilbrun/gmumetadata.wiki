@@ -41,15 +41,14 @@
   <tr>
    <td><strong>Input standards</strong>
    </td>
-   <td>Use ISO 639-2 language codes.
+   <td>
    </td>
   </tr>
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>ger
-<p>
-fre
+   <td>
+
    </td>
   </tr>
 </table>
