@@ -47,7 +47,9 @@
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>Senator Hattie W. Caraway (Ark) with 1938 Veterans of Foreign Wars (VFW)
+   <td>
+<p>
+Senator Hattie W. Caraway (Ark) with 1938 Veterans of Foreign Wars (VFW)
 <p>
 War damage 1
 <p>
