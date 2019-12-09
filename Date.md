@@ -41,13 +41,15 @@
   <tr>
    <td><strong>Input standards</strong>
    </td>
-   <td>All dates, including uncertain dates and date ranges, should be expressed in Extended Date/Time Format (EDTF).
+   <td>All dates, including uncertain dates and date ranges, should be expressed in [Extended Date/Time Format (EDTF)](https://www.loc.gov/standards/datetime/).
    </td>
   </tr>
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>1938-04-01
+   <td>
+<p>
+1938-04-01
 <p>
 1936/1939
 <p>
