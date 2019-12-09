@@ -41,7 +41,7 @@
   <tr>
    <td><strong>Input standards</strong>
    </td>
-   <td>All dates, including uncertain dates and date ranges, should be expressed in [Extended Date Time Format (ETDF)](https://www.loc.gov/standards/datetime/)
+   <td>All dates, including uncertain dates and date ranges, should be expressed in [Extended Date Time Format](https://www.loc.gov/standards/datetime/)
    </td>
   </tr>
   <tr>
