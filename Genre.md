@@ -47,7 +47,9 @@
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>advertisements
+   <td>
+<p>
+advertisements
 <p>
 photographs
    </td>
