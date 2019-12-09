@@ -47,7 +47,9 @@
   <tr>
    <td><strong>Usage examples</strong>
    </td>
-   <td>Still Image
+   <td>
+<p>
+Still Image
 <p>
 Moving Image
 <p>
