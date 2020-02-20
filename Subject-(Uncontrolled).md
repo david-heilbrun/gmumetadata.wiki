@@ -41,7 +41,7 @@
   <tr>
    <td><strong>Input standards</strong>
    </td>
-   <td>Format according to LCSH guidelines (capitalized, plural, omit initial articles, etc.).
+   <td>All effort should be made to format terms according to LCSH guidelines (capitalized, plural, omit initial articles, etc.).
    </td>
   </tr>
   <tr>
