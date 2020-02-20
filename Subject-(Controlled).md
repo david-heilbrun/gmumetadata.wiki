@@ -43,7 +43,7 @@ dc.subject.other
   <tr>
    <td><strong>Input standards</strong>
    </td>
-   <td>Use a controlled vocabulary such as LCSH or a locally controlled term. Do not subdivide by location or genre/form, those go in other fields. 
+   <td>Use a controlled vocabulary such as LCSH. If possible, do not subdivide by location or genre/form, and instead record those in Spatial Coverage and Genre/Form respectively.
    </td>
   </tr>
   <tr>
