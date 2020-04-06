@@ -17,7 +17,7 @@
   <tr>
    <td><strong>Dublin Core mapping</strong>
    </td>
-   <td>dcterms:source
+   <td>dcterms:isReferencedBy
    </td>
   </tr>
   <tr>
